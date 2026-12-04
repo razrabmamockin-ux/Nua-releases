@@ -1,0 +1,37 @@
+{
+  "name": "Nua",
+  "identifier": "app.nua.source",
+  "subtitle": "Личный словарь и спокойные повторения английского",
+  "description": "Офлайн-словарь Nua с 3D-карточками, фонетикой IPA, уровнями CEFR A1–C2 и умными повторениями SM-2.",
+  "website": "https://nua-home.pages.dev/",
+  "tintColor": "#EE9F80",
+  "apps": [
+    {
+      "name": "Nua",
+      "bundleIdentifier": "app.nua.nuaApp",
+      "developerName": "Roman Vinogradov",
+      "subtitle": "Личный словарь и 3D-карточки",
+      "localizedDescription": "Nua — личный словарь и спокойные повторения английского без перегрузки: 3D-карточки, транскрипция IPA, CEFR A1–C2 и встроенный алгоритм интервальных повторений.",
+      "iconURL": "https://nua-app.pages.dev/icons/Icon-512.png",
+      "tintColor": "#EE9F80",
+      "category": "education",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "8",
+          "date": "2026-12-05",
+          "localizedDescription": "Встроенные обновления в приложении, проверка SHA-256, AltStore/SideStore source.json и улучшенная стабильность.",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.5.0/Nua-v1.5.0-iphone-unsigned.ipa",
+          "size": 24284966,
+          "sha256": "3672e3e2d9976a63d8a0e26608f7bd8b7fbe222b5248ef79842b7b096cb7b310",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
