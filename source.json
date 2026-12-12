@@ -17,13 +17,13 @@
       "category": "education",
       "versions": [
         {
-          "version": "1.5.0",
-          "buildVersion": "8",
-          "date": "2026-12-05",
-          "localizedDescription": "Встроенные обновления в приложении, проверка SHA-256, AltStore/SideStore source.json и улучшенная стабильность.",
-          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.5.0/Nua-v1.5.0-iphone-unsigned.ipa",
-          "size": 24284966,
-          "sha256": "3672e3e2d9976a63d8a0e26608f7bd8b7fbe222b5248ef79842b7b096cb7b310",
+          "version": "1.6.0",
+          "buildVersion": "9",
+          "date": "2026-12-12",
+          "localizedDescription": "ИИ-автозаполнение с обязательным IPA (Gemini + OpenAI прокси), фразы с предлогами, свои темы, фильтры и 4-й режим «Примеры».",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.6.0/Nua-v1.6.0-iphone-unsigned.ipa",
+          "size": 24297986,
+          "sha256": "cd69c1bcc1d0c3dee05e0305623409a452126e354a1c56c1ede80e0cb76ca98c",
           "minOSVersion": "12.0"
         }
       ],
