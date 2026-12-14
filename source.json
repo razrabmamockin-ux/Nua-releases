@@ -17,13 +17,13 @@
       "category": "education",
       "versions": [
         {
-          "version": "1.6.0",
-          "buildVersion": "9",
-          "date": "2026-12-12",
-          "localizedDescription": "ИИ-автозаполнение с обязательным IPA (Gemini + OpenAI прокси), фразы с предлогами, свои темы, фильтры и 4-й режим «Примеры».",
-          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.6.0/Nua-v1.6.0-iphone-unsigned.ipa",
-          "size": 24297986,
-          "sha256": "cd69c1bcc1d0c3dee05e0305623409a452126e354a1c56c1ede80e0cb76ca98c",
+          "version": "1.6.1",
+          "buildVersion": "10",
+          "date": "2026-12-14",
+          "localizedDescription": "Мультивыбор вариантов ИИ по уровням CEFR, сохранение новых карточек в общий каталог, исправлены мобильный поиск и полноэкранный редактор.",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.6.1/Nua-v1.6.1-iphone-unsigned.ipa",
+          "size": 24305191,
+          "sha256": "7fa8a6780cc292930f2f2fc35865f18d2acfd94ddec4b42db9a3baf4bb4aac5f",
           "minOSVersion": "12.0"
         }
       ],
