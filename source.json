@@ -17,13 +17,13 @@
       "category": "education",
       "versions": [
         {
-          "version": "1.7.0",
-          "buildVersion": "15",
-          "date": "2026-12-14T16:37:00Z",
-          "localizedDescription": "v1.7.0 (15): открытый общий облачный каталог на базе Cloudflare D1 (/api/catalog), дедупликация дублей, автоперенос локальных слов и фильтр «Из облака».",
-          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.7.0/Nua-v1.7.0-iphone-unsigned.ipa",
-          "size": 24323555,
-          "sha256": "f648c981b90332e9289b4cab8063681dd198933e88dc4faf0afc6069bb59a47f",
+          "version": "1.8.0",
+          "buildVersion": "16",
+          "date": "2026-12-14T19:15:00Z",
+          "localizedDescription": "v1.8.0 (16): портативный JSON-бэкап (экспорт и восстановление со слиянием) и расширение каталога с 280 до 1 014 карточек с IPA US/UK.",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.8.0/Nua-v1.8.0-iphone-unsigned.ipa",
+          "size": 24569426,
+          "sha256": "27b0f7fccf4e8a9d6320aac6034338f7ed2a90c1a8bf5951745ac011dfdff29c",
           "minOSVersion": "12.0"
         }
       ],
