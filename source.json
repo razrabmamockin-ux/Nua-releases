@@ -17,13 +17,13 @@
       "category": "education",
       "versions": [
         {
-          "version": "1.10.0",
-          "buildVersion": "19",
-          "date": "2026-12-14T20:40:00Z",
-          "localizedDescription": "Каталог расширен до 8 000 слов (CEFR A1-C2), озвучка US/UK, звуковые сигналы и монограмма RG Studio",
-          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.10.0/Nua-v1.10.0-iphone-unsigned.ipa",
-          "size": 25542607,
-          "sha256": "d9f5c78f18264687a7a087196a1e58e1082d7f0e32007bc34af7c0fc27d68ede",
+          "version": "1.11.0",
+          "buildVersion": "20",
+          "date": "2026-12-15",
+          "localizedDescription": "Тренажёр 3 форм глаголов V1–V3 (по фонетическим группам), письменный диктант (RU → EN) с допуском US/UK и подсветкой ошибок по буквам, а также адаптивный Умный режим · 5 мин.",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.11.0/Nua-v1.11.0-iphone-unsigned.ipa",
+          "size": 25572398,
+          "sha256": "6db3ab85e47a3c520b79a5e64bcc61f0895eaa29b6eaf30404cf729cb05a60f4",
           "minOSVersion": "12.0"
         }
       ],
