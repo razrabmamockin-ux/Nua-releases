@@ -17,13 +17,13 @@
       "category": "education",
       "versions": [
         {
-          "version": "1.6.1",
-          "buildVersion": "10",
-          "date": "2026-12-14",
-          "localizedDescription": "Мультивыбор вариантов ИИ по уровням CEFR, сохранение новых карточек в общий каталог, исправлены мобильный поиск и полноэкранный редактор.",
-          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.6.1/Nua-v1.6.1-iphone-unsigned.ipa",
-          "size": 24305191,
-          "sha256": "7fa8a6780cc292930f2f2fc35865f18d2acfd94ddec4b42db9a3baf4bb4aac5f",
+          "version": "1.7.0",
+          "buildVersion": "15",
+          "date": "2026-12-14T16:37:00Z",
+          "localizedDescription": "v1.7.0 (15): открытый общий облачный каталог на базе Cloudflare D1 (/api/catalog), дедупликация дублей, автоперенос локальных слов и фильтр «Из облака».",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.7.0/Nua-v1.7.0-iphone-unsigned.ipa",
+          "size": 24323555,
+          "sha256": "f648c981b90332e9289b4cab8063681dd198933e88dc4faf0afc6069bb59a47f",
           "minOSVersion": "12.0"
         }
       ],
