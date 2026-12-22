@@ -17,13 +17,13 @@
       "category": "education",
       "versions": [
         {
-          "version": "1.11.0",
-          "buildVersion": "20",
-          "date": "2026-12-15",
-          "localizedDescription": "Тренажёр 3 форм глаголов V1–V3 (по фонетическим группам), письменный диктант (RU → EN) с допуском US/UK и подсветкой ошибок по буквам, а также адаптивный Умный режим · 5 мин.",
-          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.11.0/Nua-v1.11.0-iphone-unsigned.ipa",
-          "size": 25572398,
-          "sha256": "6db3ab85e47a3c520b79a5e64bcc61f0895eaa29b6eaf30404cf729cb05a60f4",
+          "version": "1.12.0",
+          "buildVersion": "22",
+          "date": "2026-12-22T19:22:00Z",
+          "localizedDescription": "Разные плейлисты с ручным вводом названия и выбор конкретного плейлиста для тренировки во всех 7 режимах.",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.12.0/Nua-v1.12.0-iphone-unsigned.ipa",
+          "size": 25594535,
+          "sha256": "56c56b1233a876e6220d15c7f7d9768822c7ec0cf9dae67b2561fad4c4e69c63",
           "minOSVersion": "12.0"
         }
       ],
