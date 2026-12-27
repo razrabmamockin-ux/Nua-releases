@@ -17,6 +17,16 @@
       "category": "education",
       "versions": [
         {
+          "version": "1.13.0",
+          "buildVersion": "23",
+          "date": "2026-12-27T14:59:39Z",
+          "localizedDescription": "Выбор нескольких уровней CEFR, пометки F и I, исправленные переводы и интервалы повторения. Выбор плейлистов, вход через Google и синхронизация. Для iPhone требуется подпись IPA. Перед обновлением сохраните резервную копию.",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.13.0/Nua-v1.13.0-iphone-unsigned.ipa",
+          "size": 26303693,
+          "sha256": "23939c11e07b3db4ee962d972170b57b3425e547d12cc37470bc405390bce05b",
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.12.0",
           "buildVersion": "22",
           "date": "2026-12-22T19:22:00Z",
