@@ -17,6 +17,16 @@
       "category": "education",
       "versions": [
         {
+          "version": "1.13.1",
+          "buildVersion": "24",
+          "date": "2026-12-28T12:57:01Z",
+          "localizedDescription": "Разные значения одного слова теперь можно учить на отдельных карточках. У каждой свои плейлисты и прогресс. В тестах другие верные переводы исключены из ошибочных вариантов. Результаты поиска видны сразу под полем ввода, а кнопки оценки остаются на экране даже у длинных карточек. Перед обновлением сохраните резервную копию. Для iPhone требуется подпись IPA.",
+          "downloadURL": "https://github.com/razrabmamockin-ux/Nua-releases/releases/download/v1.13.1/Nua-v1.13.1-iphone-unsigned.ipa",
+          "size": 26315395,
+          "sha256": "346f24de83f541efd131ae1e8fc848736bccd0cbe077b86ec6835bb5d0e5b916",
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.13.0",
           "buildVersion": "23",
           "date": "2026-12-27T14:59:39Z",
